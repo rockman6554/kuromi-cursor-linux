@@ -1,6 +1,5 @@
 #!/bin/bash
 # Special thanks to konqi0139 for the automake script and some fixes
-# Carpeta del tema dentro del .tgz: Kuromi-cursor/ (index.theme, cursor.theme y cursors/)
 theme="Kuromi-cursor"
 dir="$theme/cursors/"	version="2.1"
 lik1=circle		lik2=default		lik3=help		lik4=progress	 lik5=move
