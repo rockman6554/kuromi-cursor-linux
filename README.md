@@ -7,7 +7,7 @@ Acheived with reverse engineering.</br>
  </br>
 </br>
 # Installation process</br>
-1.) 
+1.) Donwload latest file .tgz from [releases](https://github.com/rockman6554/kuromi-cursor-linux/releases) or [opendesktop](https://www.opendesktop.org/p/2343503/)  
 2.) Extract `kuromi-cursor.tgz` inside `$HOME/.icons`</br>
 3.) Select your new cursor theme</br>
 4.) Enjoy! >w< </br>
