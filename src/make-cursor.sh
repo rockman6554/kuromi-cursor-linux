@@ -8,7 +8,7 @@ lik11=link		lik12=cell		lik13=draft	 lik14=up-arrow lik15=dotbox
 mkdir -p ~/.icons 2> /dev/null
 
 while [[ $1 == -* ]]; do case "$1" in
- -h|--help) printf "\tUsage: $0 [OPTION]\n\nGlobal options:\n\t-h, --help:    show this help message\n\t-v, --version: show version num\n\t-i, --install: install theme at ~/.icons/\n\t\t note: just enter the command without arguments\n\t-f, --size-fix-gnome:   In order to have the same cursor size between\n\t\t\t\tX11 and Wayland windows apply the fix argument.\n\n" && exit ;; -v|--version) printf "\n$version\n\n" && exit ;; -i|--install) tar -xf Kuromi-cursor.tgz -C ~/.icons/ && exit ;; -f|--size-fix-gnome) gsettings set org.gnome.desktop.interface cursor-size "48" || exit ;; *) printf "Invalid option: $1 \n\n\tType: $0 -h to show help.\n" && exit ;;
+ -h|--help) printf "\tUsage: $0 [OPTION]\n\nGlobal options:\n\t-h, --help \t\tShow this help message\n\t-v, --version \t\tShow version num\n\t-i, --install \t\tInstall theme at ~/.icons/\n\t-f, --size-fix-gnome \tIn order to have the same cursor size between\n\t\t\t\tX11 and Wayland windows apply the fix argument\n\n" && exit ;; -v|--version) printf "\n$version\n\n" && exit ;; -i|--install) tar -xf Kuromi-cursor.tgz -C ~/.icons/ && exit ;; -f|--size-fix-gnome) gsettings set org.gnome.desktop.interface cursor-size "48" || exit ;; *) printf "Invalid option: $1 \n\n\tType: $0 -h to show help.\n" && exit ;;
 esac
 done
 
