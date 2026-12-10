@@ -13,11 +13,13 @@ Acheived with reverse engineering.</br>
 3.) Select your new cursor theme</br>
 4.) Enjoy! >w< </br>
 </br>
-<img width="800" height="438" alt="kuromi-cursor" src="https://github.com/user-attachments/assets/9595545f-6eab-4d1d-8df8-a2b252a075e3" />
+<img width="100" height="100" alt="ac8e740f3725296a81f6da8e13e24d47_preview_rev_1" src="https://github.com/user-attachments/assets/56f0fc83-7f3d-412c-ae27-41d6adf48459" />
 </br>
 
 
-# Make the cursor by yourself</br>
+# Build the cursor by yourself</br>
+### Prerequisites</br>
+Install [xcursorgen](https://gitlab.freedesktop.org/xorg/app/xcursorgen)  _(check package availability in your linux distro)_
 1. ) In `src/` folder use `make-cursor.sh`</br>
 ```
 Usage: src/make-cursor.sh [OPTION]
@@ -30,6 +32,11 @@ Global options:
                                 X11 and Wayland windows apply the fix argument
 
 ```
+# Cursors preview</br>
+</br>
+<img width="600" height="338" alt="0e607b7b-3424-4ec7-9fe5-b27d87d96f35" src="https://github.com/user-attachments/assets/ed1ab0c7-3488-4a06-a27c-b0a70c638992" />
+</br>
+
 # Credits and disclaimer</br>
 Special thanks to [@Konqi0139](https://github.com/Konqi0139) for adding a new cursor. </br></br>
 The main goal is bring this cursor for Linux, and has no intention from being monetized or anything.</br>Please support the original artist in the link below.</br>
